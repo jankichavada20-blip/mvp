@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel | Mind Vision Power</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+  <div class="logo">Admin Panel</div>
+</header>
+
+<nav id="sideMenu">
+  <a href="#">Dashboard</a>
+  <a href="#">User Requests</a>
+  <a href="#">Payment Approvals</a>
+  <a href="#">KYC Approvals</a>
+  <a href="#">Affiliate Earnings</a>
+  <a href="#">Leaderboard</a>
+  <a href="#">Logout</a>
+</nav>
+
+<main class="content">
+
+  <!-- USER APPROVAL -->
+  <section class="box">
+    <h2>User Registration Requests</h2>
+    <table>
+      <tr><th>Name</th><th>Email</th><th>Action</th></tr>
+      <tr>
+        <td>Rahul</td><td>rahul@gmail.com</td>
+        <td>
+          <button class="approve">Approve</button>
+          <button class="reject">Reject</button>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- PAYMENT APPROVAL -->
+  <section class="box">
+    <h2>Payment Approvals</h2>
+    <table>
+      <tr><th>User</th><th>Package</th><th>Screenshot</th><th>Action</th></tr>
+      <tr>
+        <td>Amit</td><td>Big Package</td>
+        <td><a href="#">View</a></td>
+        <td>
+          <button class="approve">Approve</button>
+          <button class="reject">Reject</button>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- KYC APPROVAL -->
+  <section class="box">
+    <h2>KYC Verification</h2>
+    <table>
+      <tr><th>Name</th><th>Bank</th><th>Account</th><th>Action</th></tr>
+      <tr>
+        <td>Neha</td><td>SBI</td><td>XXXX1234</td>
+        <td>
+          <button class="approve">Approve</button>
+          <button class="reject">Reject</button>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

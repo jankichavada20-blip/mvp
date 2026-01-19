@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register | Mind Vision Power</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="auth-box">
+  <h2>Register</h2>
+
+  <input type="text" placeholder="Full Name">
+  <input type="email" placeholder="Email ID">
+  <input type="password" id="regPass" placeholder="Password">
+  <input type="text" placeholder="Referral ID (Optional)">
+
+  <div class="show">
+    <input type="checkbox" onclick="showPass()"> Show Password
+  </div>
+
+  <button onclick="register()">Create Account</button>
+
+  <p>Already have account? <a href="login.html">Login</a></p>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

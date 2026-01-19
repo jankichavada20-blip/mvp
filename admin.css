@@ -1,0 +1,19 @@
+body{margin:0;font-family:Arial;background:#0b0f1a;color:#fff}
+header{display:flex;align-items:center;padding:15px;background:#000}
+.menu{font-size:26px;color:#00ffcc;cursor:pointer}
+.logo{margin-left:15px;font-size:20px}
+
+#sideMenu{
+position:fixed;left:-260px;top:0;width:260px;height:100%;
+background:#000;padding-top:60px;transition:.3s}
+#sideMenu a{display:block;color:#fff;padding:14px;text-decoration:none}
+#sideMenu a:hover{background:#00ffcc;color:#000}
+
+.content{padding:30px}
+.box{background:#111;padding:20px;border-radius:10px;margin-bottom:20px}
+
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #333;text-align:left}
+
+.approve{background:#00ffcc;border:none;padding:6px 12px;margin-right:5px}
+.reject{background:#ff4444;border:none;padding:6px 12px;color:#fff}

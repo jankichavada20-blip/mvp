@@ -1,0 +1,129 @@
+/* ===== GLOBAL ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #0a0f1f, #020617);
+  color:#fff;
+  min-height:100vh;
+}
+
+/* ===== CONTAINER ===== */
+.kyc-container{
+  max-width:720px;
+  margin:40px auto;
+  background:#0b1228;
+  border-radius:16px;
+  padding:25px;
+  box-shadow:0 0 30px rgba(0,255,200,0.15);
+}
+
+/* ===== TITLE ===== */
+.kyc-title{
+  text-align:center;
+  font-size:26px;
+  margin-bottom:8px;
+  color:#00ffd5;
+}
+
+.kyc-subtitle{
+  text-align:center;
+  font-size:14px;
+  color:#9ca3af;
+  margin-bottom:25px;
+}
+
+/* ===== FORM ===== */
+.kyc-form{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+
+/* ===== INPUT GROUP ===== */
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  font-size:14px;
+  margin-bottom:6px;
+  color:#c7d2fe;
+}
+
+.form-group input,
+.form-group select{
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #1e3a8a;
+  background:#020617;
+  color:#fff;
+  font-size:15px;
+  outline:none;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+  border-color:#00ffd5;
+  box-shadow:0 0 8px rgba(0,255,200,0.5);
+}
+
+/* ===== FILE UPLOAD ===== */
+.form-group input[type="file"]{
+  padding:10px;
+  background:#020617;
+  border:1px dashed #00ffd5;
+  cursor:pointer;
+}
+
+/* ===== ACCOUNT TYPE ===== */
+.account-type{
+  display:flex;
+  gap:20px;
+  margin-top:5px;
+}
+
+.account-type label{
+  font-size:14px;
+  cursor:pointer;
+}
+
+/* ===== BUTTON ===== */
+.kyc-btn{
+  margin-top:10px;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#00ffd5,#2563eb);
+  color:#020617;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.kyc-btn:hover{
+  transform:scale(1.02);
+  box-shadow:0 0 20px rgba(0,255,200,0.6);
+}
+
+/* ===== STATUS ===== */
+.kyc-status{
+  margin-top:15px;
+  text-align:center;
+  font-size:14px;
+  color:#22c55e;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+  .kyc-container{
+    margin:20px;
+    padding:20px;
+  }
+}
